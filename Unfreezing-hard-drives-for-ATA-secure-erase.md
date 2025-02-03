@@ -5,7 +5,7 @@ Two methods described. First uses rtcwake:
 rtcwake -m mem -s 5 
 ```
 
-While the second is described writes a text command to the /sys/power/state file
+While the second is described writes a text command that is written to the /sys/power/state file.
 ```
 echo -n mem > /sys/power/state
 ```
