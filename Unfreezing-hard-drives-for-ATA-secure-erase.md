@@ -1,7 +1,7 @@
 # How to suspend to RAM to unfreeze a frozen drive
 
 >[!NOTE]
-These commands will only work with ShredOS if you are using the vanilla version of ShredOS. This is because the Linux Direct Rendering Manager (DRM) is required to correctly wake the display hardware, with the nomodeset version of ShredOS DRM is disabled and you may end up with a blank screen after rewaking.
+These commands will only work reliably if you are using the vanilla version of ShredOS. This is because the Linux Direct Rendering Manager (DRM) is required to correctly wake the display hardware, with the nomodeset version of ShredOS DRM is disabled and you may end up with a blank screen after rewaking.
 
 Two methods are described. The first uses rtcwake which will suspend and re-wake after 5 seconds. 
 ```
