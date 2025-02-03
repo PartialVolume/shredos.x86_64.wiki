@@ -1,6 +1,6 @@
 # How to suspend to RAM to unfreeze a frozen drive
 
-Two methods are described. The first uses rtcwake:
+Two methods are described. The first uses rtcwake which will suspend and re-wake after 5 seconds:
 ```
 rtcwake -m mem -s 5 
 ```
