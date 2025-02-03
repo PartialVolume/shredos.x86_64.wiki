@@ -53,7 +53,7 @@ parameter in the kernel command line.
 
 The properties of all of the sleep states are described below.
 
-
+### Suspend-To-Idle
 State:		Suspend-To-Idle
 ACPI state:	S0
 Label:		"s2idle" ("freeze")
@@ -68,7 +68,7 @@ This state can be used for platforms without Power-On Suspend/Suspend-to-RAM
 support, or it can be used in addition to Suspend-to-RAM to provide reduced
 resume latency.  It is always supported.
 
-
+### Standby / Power-On Suspend
 State:		Standby / Power-On Suspend
 ACPI State:	S1
 Label:		"shallow" ("standby")
@@ -85,7 +85,7 @@ state.  For this reason, it should allow more energy to be saved relative to
 Suspend-To-Idle, but the resume latency will generally be greater than for that
 state.
 
-
+### Suspend-to-RAM
 State:		Suspend-to-RAM
 ACPI State:	S3
 Label:		"deep"
@@ -108,7 +108,7 @@ when entering STR, so devices must be able to handle the transition back to the
 For at least ACPI, STR requires some minimal boot-strapping code to resume the
 system from it.  This may be the case on other platforms too.
 
-
+### Suspend-to-disk
 State:		Suspend-to-disk
 ACPI State:	S4
 Label:		"disk"
